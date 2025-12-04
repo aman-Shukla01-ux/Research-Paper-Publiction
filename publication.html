@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>International Journals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+            margin: 0;
+            padding: 20px;
+        }
+        .editor-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+  vertical-align: middle;
+  object-fit: cover;
+}
+ul li {
+  margin-bottom: 15px;
+}
+
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .flip-container {
+            margin-bottom: 20px;
+        }
+
+        .flip-btn {
+            padding: 12px 28px;
+            font-size: 18px;
+            border: none;
+            background-color: #ff7f50;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .flip-btn:hover {
+            background-color: #ff5722;
+            transform: scale(1.05);
+        }
+
+        .categories {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        .category {
+            background: #f0f0f0;
+            padding: 15px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.3s;
+            font-size: 16px;
+            text-align: center;
+            min-width: 250px;
+        }
+
+        .category:hover {
+            background: #74ebd5;
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+        .details {
+            margin-top: 40px;
+        }
+
+        /* Adjusted publish button styling */
+        #publishBtn {
+            margin-top: 20px;
+            padding: 10px 30px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        #publishBtn:hover {
+            background: #45a049;
+        }
+
+        /* Image styling adjustments */
+        #journalImage {
+            margin-top: 20px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            max-height: 300px; /* Prevent the image from being too tall */
+            object-fit: cover; /* Maintain aspect ratio and prevent stretching */
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+    <div class="container">
+        <h1>International Journals</h1>
+        
+        <div class="flip-container">
+            <button id="flipButton" class="flip-btn">Show Journals</button>
+        </div>
+
+        <div class="categories" id="categories" style="display: none;">
+            <!-- Categories will appear here -->
+        </div>
+
+        <div id="details">
+            <h2 id="journalTitle"></h2>
+            <p id="journalDescription"></p>
+            <img id="journalImage" alt="" /> <!-- Image will be displayed here -->
+            <button id="publishBtn" style="display: none;">Publish</button>
+        </div>
+        
+    </div>
+    <div style="margin-top: 40px; text-align: left;">
+        <h3>Downloads</h3>
+        <ul>
+            <li><a href="gudlinesform.pdf" target="_blank">Download Guidelines PDF</a></li>
+            <li><a href="GIAR_Copyright_Transfer_Form.pdf.pdf" target="_blank">Download Sample Paper PDF</a></li>
+        </ul>
+    </div>
+    
+    <script src="publication.js"></script>
+</body>
+</html>

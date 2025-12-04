@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Social Style Login</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-wrapper {
+      background: white;
+      width: 350px;
+      padding: 40px 30px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .login-wrapper h1 {
+      font-family: 'Arial', sans-serif;
+      font-size: 30px;
+      margin-bottom: 30px;
+      color: #1877f2; /* Facebook blue */
+    }
+
+    .login-wrapper input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .login-wrapper button {
+      width: 100%;
+      padding: 12px;
+      background-color: #1877f2;
+      color: white;
+      font-weight: bold;
+      font-size: 15px;
+      border: none;
+      border-radius: 6px;
+      margin-top: 12px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .login-wrapper button:hover {
+      background-color: #165cdb;
+    }
+
+    .login-wrapper .link {
+      margin-top: 16px;
+      font-size: 13px;
+    }
+
+    .login-wrapper .link a {
+      color: #1877f2;
+      text-decoration: none;
+    }
+
+    .login-wrapper .link a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 400px) {
+      .login-wrapper {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-wrapper">
+    <h1>Login</h1> <!-- You can use an image/logo here -->
+    <form>
+      <input type="text" placeholder="Phone number or email" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit">Log In</button>
+    </form>
+    <div class="link">
+      <p><a href="#">Forgotten password?</a></p>
+      <p>Don't have an account? <a href="#">Sign up</a></p>
+    </div>
+  </div>
+
+</body>
+</html>

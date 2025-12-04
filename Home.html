@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f2f5;
+      padding-top: 90px;
+    }
+
+    .navigation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #4b1e1e, #5e2c0d);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+    .logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      position: relative;
+    }
+
+    .right a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      transition: transform 0.3s, color 0.3s;
+      position: relative;
+    }
+
+    .right a:hover {
+      color: #ffea00;
+      transform: scale(1.1);
+    }
+
+   
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 130%;
+      left: 0;
+      background-color: white;
+      border-radius: 10px;
+      min-width: 180px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      z-index: 999;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 12px 16px;
+      color: #007bff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #f1f1f1;
+    }
+
+    .login-btn {
+      padding: 8px 16px;
+      background-color: rgb(61, 80, 226);
+      color: #007bff;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.3s;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      text-decoration: none;
+    }
+
+    .login-btn:hover {
+      background-color: #ffea00;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+  </style>
+</head>
+<body>
+<div class="navigation">
+  <div class="left">
+    <img src="logo.jpg" alt="Logo" class="logo">
+  </div>
+  <div class="right">
+    <a href="abouth.html">About</a>
+
+
+    <div class="dropdown">
+      <a href="#" onclick="toggleOptions()">Membership</a>
+      <div id="membershipOptions" class="dropdown-content">
+        <a href="Individual.html">Individual</a>
+        <a href="corporate.html">Corporate</a>
+      </div>
+    </div>
+
+
+
+
+    <div class="dropdown">
+      <a href="#">Research ▾</a>
+      <div class="dropdown-content">
+        <a href="#">Conference</a>
+        <a href="#">Project</a>
+        <a href="publication.html">Publication</a>
+        <a href="#">Award</a>
+        <a href="#">internship</a>
+        <a href="#">Fellowship</a>
+      </div>
+    </div>
+
+   
+    <a href="#">Notice</a>
+    <a href="#">Gallery</a>
+    <a href="contact.html">Contact</a>
+
+    <a href="login.html" class="login-btn">Login</a>
+  </div>
+</div>
+
+</body>
+<script src="Home.js"></script>
+</html>
